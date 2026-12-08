@@ -1,0 +1,22 @@
+[
+    {
+        "nome": "Mouse",
+        "preco": 65.0,
+        "quantidade": 3
+    },
+    {
+        "nome": "Monitor",
+        "preco": 750.0,
+        "quantidade": 2
+    },
+    {
+        "nome": "Fone",
+        "preco": 50.0,
+        "quantidade": 5
+    },
+    {
+        "nome": "Teclado",
+        "preco": 120.0,
+        "quantidade": 8
+    }
+]
