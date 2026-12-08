@@ -1,4 +1,4 @@
-# Sistema de Controle de Estoque (CLI)
+# Sistema de Controle de Estoque 
 
 Sistema de gerenciamento de estoque desenvolvido em  *Python* para linha de comando, com operações completas de *CRUD*, regras de integridade de dados, relatórios gerenciais e persistência automática em arquivo *JSON*.
 
